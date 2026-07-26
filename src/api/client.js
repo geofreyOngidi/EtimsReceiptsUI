@@ -6,7 +6,7 @@ const USE_MOCK = import.meta.env.VITE_USE_MOCK !== "false"; // default true unti
 const wait = (ms = 450) => new Promise((r) => setTimeout(r, ms));
 
 export const http = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || "/api",
+  baseURL: import.meta.env.VITE_API_BASE_URL || "https://etims-receiptsapi.midasdigi.com/api",
   withCredentials: true, // send the session/JWT cookie set by Spring Security
 });
 
