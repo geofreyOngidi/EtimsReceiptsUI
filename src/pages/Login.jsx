@@ -74,7 +74,7 @@ export default function Login() {
           </>
         )}
 
-        <div style={{ marginTop: 24, padding: 16, border: `1px dashed ${theme.line}`, borderRadius: 6, background: "rgba(180,136,74,0.05)" }}>
+        {/* <div style={{ marginTop: 24, padding: 16, border: `1px dashed ${theme.line}`, borderRadius: 6, background: "rgba(180,136,74,0.05)" }}>
           <p style={{ margin: "0 0 10px", fontSize: 11.5, color: theme.slate, textTransform: "uppercase", letterSpacing: ".06em", fontFamily: theme.mono }}>Try the demo</p>
           <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
             {[["owner", "Owner", "Alena Kimutai", "254712●●●341"], ["manager", "Account Manager", "Brian Otieno", "254733●●●902"], ["admin", "Admin", "Platform Ops", "254700●●●001"]].map(([key, role, name, num]) => (
@@ -84,7 +84,7 @@ export default function Login() {
               </button>
             ))}
           </div>
-        </div>
+        </div> */}
 
         <a onClick={() => navigate("/")} style={{ display: "block", textAlign: "center", marginTop: 20, fontSize: 12.5, color: theme.slate, textDecoration: "none", cursor: "pointer" }}>
           <ArrowLeft size={12} style={{ display: "inline", marginRight: 4, verticalAlign: -2 }} />Back to site

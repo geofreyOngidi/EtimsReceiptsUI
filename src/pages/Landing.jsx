@@ -56,7 +56,22 @@ export default function Landing() {
     { n: "Finance Team", t: "Companies with more than one PIN", d: "Owners hold the PIN, managers do the filing, and the record shows who did what.", items: ["Invite colleagues onto specific accounts only", "Full audit trail — AI-scanned vs manual", "One dashboard across every PIN the business runs"] },
   ];
   const steps = [
-    ["01", 'Say "Hi" to register', "Enter your KRA PIN, or National ID as an individual — verified automatically, in under a minute."],
+        [
+      "01",
+      'Say "Hi" on WhatsApp',
+      <>
+        Message{" "}
+        <a
+          href="https://wa.me/14155238886?text=Hi"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-green-600 underline"
+        >
+          +1 (415) 523-8886
+        </a>{" "}
+        to register. Enter your KRA PIN or National ID as an individual—verified automatically in under a minute.
+      </>
+    ],
     ["02", "Send a photo of the receipt", "Choose the account it belongs to, then attach the photo like any other chat."],
     ["03", "Confirm what was read", "Supplier, PIN, amount, tax and date come back for review. Nothing saves without your say-so."],
     ["04", "Find it later on the web", "Search by PIN, filter by date, export the whole ledger, or hand it to your accountant."],
@@ -89,7 +104,16 @@ export default function Landing() {
             </button>
             <div className="ts-nav-cta" style={{ gap: 10 }}>
               <Btn variant="ghost" small onClick={goLogin}>Log in</Btn>
-              <Btn variant="brass" small onClick={goLogin}>Get started</Btn>
+              <a
+              
+              href="https://wa.me/+14155238886?text=Hi"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Btn variant="brass" small>
+                Get started
+              </Btn>
+            </a>
             </div>
           </div>
         </div>
