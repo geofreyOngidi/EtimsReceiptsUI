@@ -43,7 +43,7 @@ export default function Landing() {
   const closeMenu = () => setMenuOpen(false);
 
   const features = [
-    { t: "WhatsApp capture", d: "Send a photo of any receipt to the number you already message. It's logged the instant it arrives." },
+    { t: "WhatsApp capture", d: "Send a photo/PDF of any receipt to the number you already message. It's logged the instant it arrives." },
     { t: "AI vision extraction", d: "Supplier, PIN, amount, tax and date are read automatically — you always confirm before it saves." },
     { t: "Multi-PIN accounts", d: "Hold a company PIN and a personal PIN side by side, and switch without switching logins." },
     { t: "Delegated access", d: "Invite a colleague as an Account Manager on exactly the PINs you own — never all of them." },
@@ -213,8 +213,17 @@ export default function Landing() {
       <footer style={{ borderTop: `1px solid ${theme.line}`, padding: "40px 28px 32px" }}>
         <div style={{ maxWidth: 1180, margin: "0 auto", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 20 }}>
           <p style={{ fontSize: 12, color: theme.slateLight, maxWidth: 520, lineHeight: 1.6 }}>
-            TaxScanner is an independent record-keeping tool and is not yet integrated with KRA's eTIMS system — every receipt shows "Pending Verification" until that integration goes live.
-          </p>
+
+              Developed by <strong>Technova Solutions </strong>. For support,{" "}
+              <a
+                href="https://wa.me/254748974489?text=Hi"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: theme.gold, textDecoration: "none" }}
+              >
+                chat with us on WhatsApp: +254 748 974 489
+              </a>.
+            </p>
           <div style={{ display: "flex", gap: 20, fontSize: 13 }}>
             <a href="#features" style={{ color: theme.slate, textDecoration: "none" }}>Features</a>
             <a href="#audience" style={{ color: theme.slate, textDecoration: "none" }}>Who it's for</a>
